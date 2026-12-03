@@ -50,9 +50,8 @@ export function calculateStability(input) {
   const ballastCg = g.noseLengthM * 0.05;
   const finMass = m.finMassEachKg * g.finCount;
   const waterMass = rocketType === 'pet' ? waterVolumeM3 * 1000 : 0;
-  const bottleArea = Math.PI * (g.bodyDiameterM / 2) ** 2;
-  const waterHeight = Math.min(bodyLength, waterVolumeM3 / bottleArea);
-  const waterCg = g.noseLengthM + bodyLength - waterHeight / 2;
+  // 旧iOS版と同じく、水の重心を胴体中央に置く。
+  const waterCg = g.noseLengthM + bodyLength / 2;
   const baseMass = m.noseMassKg + m.bodyMassKg + finMass;
   const baseMoment = m.noseMassKg * noseCg + m.bodyMassKg * bodyCg + finMass * finCg;
   const fullBaseMass = baseMass + waterMass;

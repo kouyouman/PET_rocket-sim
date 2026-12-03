@@ -50,6 +50,8 @@ test('hydrogen stability recommendation threshold remains 1.0',()=>{
 test('default PET mass breakdown separates 70 g base mass from recommended ballast',()=>{
   const input=structuredClone(base);input.targetStaticMargin=1.2;const result=calculateStability(input);
   assert.ok(Math.abs(result.baseDryMassKg-.07)<1e-12);
-  assert.ok(result.recommendedBallastKg>.45&&result.recommendedBallastKg<.49);
+  // 水の重心を胴体中央に置いた場合の参照値：約285.962 g。
+  // 計算結果の単位はkg。許容差は0.01 g。
+  assert.ok(Math.abs(result.recommendedBallastKg - 0.2859618824) < 0.00001);
   assert.equal(result.appliedBallastKg,0);
 });
