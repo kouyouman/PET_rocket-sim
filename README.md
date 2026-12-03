@@ -19,7 +19,6 @@ No installation or GitHub account is required. Open the link above to get starte
 - **パラシュートの設計**：機体重量と目標降下速度から、必要なパラシュート寸法を計算します。
 - **飛行シミュレーション**：水ロケットの圧力・水量・ノズル径・打ち上げ角度などを設定して、飛行を計算します。
 
-English:
 
 - **Static stability**: Calculate the center of gravity, center of pressure, static margin, and ballast needed for a target static margin.
 - **3D visualization**: View the rocket geometry and the locations of its centers of gravity and pressure.
@@ -33,7 +32,6 @@ English:
 3. 重心・空力中心・静安定余裕を確認し、設計を調整します。
 4. パラシュートや飛行の計算へ進みます。水素ロケットの飛行計算は未対応です。
 
-English:
 
 1. Open the simulator and select a mode and rocket type.
 2. Enter the rocket dimensions, component masses, and fin geometry.
