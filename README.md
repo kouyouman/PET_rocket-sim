@@ -46,26 +46,6 @@ PETモードの静安定計算では、旧iOS版と同じく、水の重心を�
 
 For PET-mode static stability, a simplified model places the water's center of gravity at the midpoint of the body, following the earlier iOS model. The nose-position coefficient remains 2/3. Results are model-based estimates.
 
-## ローカルで実行する / Run locally
-
-リポジトリを取得し、そのフォルダで以下を実行します。Node.js・npmとPython 3が必要です。
-
-Download or clone the repository, then run the following command from its root directory. Node.js, npm, and Python 3 are required for these commands.
-
-```sh
-npm run serve
-```
-
-ブラウザで [http://localhost:8000](http://localhost:8000) を開きます。
-
-Open [http://localhost:8000](http://localhost:8000) in your browser.
-
-テストの実行 / Run tests:
-
-```sh
-npm test
-```
-
 ## 開発者 / Developer
 
 [kouyouman](https://github.com/kouyouman)
